@@ -1,0 +1,21 @@
+-- random loot box simulator
+
+math.randomseed(os.time())
+
+local loot = {
+    "common stick",
+    "rusty sword",
+    "magic apple",
+    "legendary drip jacket",
+    "ancient coin",
+    "cursed spoon",
+    "ultra rare dragon egg"
+}
+
+function openBox()
+    local item = loot[math.random(1, #loot)]
+    print("you opened a box and got: " .. item)
+end
+
+print("opening loot box...")
+openBox()
